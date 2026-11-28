@@ -38,7 +38,7 @@ Landing page de vendas do **Berinjela**, suplemento natural (vitalidade, disposi
 - Fontes: `font-display` (títulos) e `font-body` (texto).
 - Textos em português do Brasil, com tom discreto e elegante.
 - WhatsApp de vendas: `https://wa.me/5541988739688` (aparece no `Footer.tsx`). Se mudar o número, procure em todos os arquivos.
-- Preços: cada kit em `products.ts` tem preço cheio, preço no Pix e preço por cápsula. Ao mudar um preço, recalcule os campos ligados a ele.
+- Preços: cada kit em `products.ts` tem 5 campos ligados: `price` (cheio), `pixPrice`, `pixDiscount` (= price − pixPrice), `pricePerCapsule` (= price ÷ cápsulas) e `pixPricePerCapsule` (= pixPrice ÷ cápsulas). Os valores por cápsula são cortados nos centavos, sem arredondar (149,90 ÷ 30 = 4,99). Ao mudar um preço, recalcule todos.
 
 ## Cuidados
 - Suplemento não pode prometer cura nem tratamento de doença (regra da Anvisa). Evite textos como "cura" ou "trata disfunção".
